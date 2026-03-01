@@ -29,6 +29,3 @@ I love building things, and I enjoy creating **open-source tools** that are actu
 ### 📫 Reach me
 - GitHub: [@youlam69](https://github.com/youlam69)
 
----
-
-[![Buy Me a Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ismailelbakkouchi)
